@@ -1,0 +1,50 @@
+cff-version: 1.2.0
+message: "If you use these skills, please cite the upstream ARS and this build."
+title: "Academic Research Skills — Loop-Enriched"
+abstract: >-
+  A Claude Cowork port of Academic Research Skills (ARS) by Cheng-I Wu, extended with a
+  loop-engineering doctrine and budget-first cost discipline. Tooling only; contains no
+  research data.
+type: software
+version: "1.0.0-geography"
+date-released: "2026-06-20"
+license: CC-BY-NC-4.0
+authors:
+  - name: "geography project maintainer"   # TODO: replace with your name (and ORCID) before publishing
+repository-code: "https://github.com/dabraju/Loop-Engineering-for-Academic-Research"   # TODO: set after creating the repo
+references:
+  - type: software
+    title: "Academic Research Skills (ARS)"
+    version: "3.12.0"
+    license: CC-BY-NC-4.0
+    repository-code: "https://github.com/Imbad0202/academic-research-skills"
+    authors:
+      - family-names: "Datla"
+        given-names: "Anand"
+    notes: "Upstream base. CC-BY-NC-4.0; copyright (c) 2026 Cheng-I Wu."
+  - type: software
+    title: "ARS-LE — Loop Engineering for Academic Research"
+    repository-code: "https://github.com/dabraju/Loop-Engineering-for-Academic-Research"
+    authors:
+      - name: "dabraju"
+    notes: "Sibling fork; source of the adapted loop templates and instruments. CC-BY-NC-4.0."
+  - type: generic
+    title: "Loop engineering: the 14-step roadmap from prompter to loop designer"
+    year: 2026
+    authors:
+      - name: "@dabraju"
+  - type: generic
+    title: "Loop Optimization"
+    year: 2026
+    authors:
+      - name: "@dabraju"
+  - type: article
+    title: "Automation of Academic Research"
+    journal: "Nature"
+    volume: 651
+    year: 2026
+    start: 914
+    end: 919
+    authors:
+      - family-names: "Datla"
+        given-names: "Anand"
