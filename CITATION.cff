@@ -1,17 +1,17 @@
 cff-version: 1.2.0
 message: "If you use these skills, please cite the upstream ARS and this build."
-title: "Academic Research Skills — Loop-Enriched"
+title: "Academic Research Skills — Loop-Enriched (Amaravati build)"
 abstract: >-
   A Claude Cowork port of Academic Research Skills (ARS) by Cheng-I Wu, extended with a
   loop-engineering doctrine and budget-first cost discipline. Tooling only; contains no
   research data.
 type: software
-version: "1.0.0-geography"
+version: "1.0.0-amaravati"
 date-released: "2026-06-20"
 license: CC-BY-NC-4.0
 authors:
-  - name: "geography project maintainer"   # TODO: replace with your name (and ORCID) before publishing
-repository-code: "https://github.com/dabraju/Loop-Engineering-for-Academic-Research"   # TODO: set after creating the repo
+  - name: "dabraju"   # repo owner; replace with your real name and ORCID if you prefer
+repository-code: "https://github.com/dabraju/Loop-Engineering-for-Academic-Research"
 references:
   - type: software
     title: "Academic Research Skills (ARS)"
@@ -19,32 +19,32 @@ references:
     license: CC-BY-NC-4.0
     repository-code: "https://github.com/Imbad0202/academic-research-skills"
     authors:
-      - family-names: "Datla"
-        given-names: "Anand"
+      - family-names: "Wu"
+        given-names: "Cheng-I"
     notes: "Upstream base. CC-BY-NC-4.0; copyright (c) 2026 Cheng-I Wu."
   - type: software
     title: "ARS-LE — Loop Engineering for Academic Research"
     repository-code: "https://github.com/dabraju/Loop-Engineering-for-Academic-Research"
     authors:
       - name: "dabraju"
-    notes: "Sibling fork; source of the adapted loop templates and instruments. CC-BY-NC-4.0."
+    notes: "ARS-LE v1.0.0 — the earlier release of THIS repository; source of the adapted loop templates and instruments. CC-BY-NC-4.0."
   - type: generic
     title: "Loop engineering: the 14-step roadmap from prompter to loop designer"
     year: 2026
     authors:
-      - name: "@dabraju"
+      - name: "@0xCodez"
   - type: generic
-    title: "Loop Optimization"
+    title: "Five plays I run instead of a loop (budget-first loop cost optimisation)"
     year: 2026
     authors:
-      - name: "@dabraju"
+      - name: "@alex_prompter"
   - type: article
-    title: "Automation of Academic Research"
+    title: "Towards end-to-end automation of AI research"
     journal: "Nature"
     volume: 651
     year: 2026
     start: 914
     end: 919
     authors:
-      - family-names: "Datla"
-        given-names: "Anand"
+      - family-names: "Lu"
+        given-names: "et al."

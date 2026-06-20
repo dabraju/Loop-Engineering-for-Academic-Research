@@ -19,14 +19,15 @@ drafts** from any project that uses it.
 
 3. **Loop-engineering layer (this build).** `skills/shared/loop_engineering_doctrine.md` and
    `skills/shared/loop_templates/` harmonize two practitioner sources, with concrete instruments
-   adapted from a sibling fork:
+   adapted from this repository's own earlier release (ARS-LE v1.0.0):
    - **Loop-engineering structure:** @0xCodez, "Loop engineering: the 14-step roadmap from
      prompter to loop designer" (Deviatkin, 2026).
    - **Budget-first cost discipline:** @alex_prompter, "five plays I run instead of a loop" (2026).
    - **Concrete instruments** (LOOP_STATE / VISION / positionality templates, cache and
      tiered-routing tables, the corpus-scan + anonymization-HOLD pattern) adapted from
-     **ARS-LE** (`dabraju/Loop-Engineering-for-Academic-Research`, CC BY-NC 4.0), itself a fork of
-     ARS. Where ARS-LE attributes the budget plays to an anonymous post, this build credits
+     **ARS-LE v1.0.0**, the earlier release of THIS repository
+     (`dabraju/Loop-Engineering-for-Academic-Research`, CC BY-NC 4.0), itself a fork of ARS. Where
+     ARS-LE v1.0.0 attributed the budget plays to an anonymous post, this build credits
      @alex_prompter, the source it was built from.
    - **AI-research failure-mode taxonomy:** Lu et al. (2026), *Nature* 651, 914–919.
 

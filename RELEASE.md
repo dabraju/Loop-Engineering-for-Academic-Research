@@ -3,6 +3,9 @@
 A public, **tooling-only** release of an Academic Research Skills suite for Claude, extended with a
 loop-engineering doctrine and budget-first cost discipline.
 
+**Repository:** https://github.com/dabraju/Loop-Engineering-for-Academic-Research — this Cowork
+edition supersedes the earlier ARS-LE v1.0.0 in the same repository (same owner).
+
 ## What is in this release
 - The four ARS skills (`deep-research`, `academic-paper`, `academic-paper-reviewer`,
   `academic-pipeline`), the `shared/` contracts, and the `tools/` citation/integrity scripts.
@@ -21,8 +24,8 @@ loop-engineering doctrine and budget-first cost discipline.
 ## License and attribution
 **CC BY-NC 4.0** (non-commercial, attribution required). This is a derivative of ARS by
 **Cheng-I Wu**. See `LICENSE`, `NOTICE.md`, and `ATTRIBUTION.md` for the full chain (ARS · ARS-LE ·
-@0xCodez · @alex_prompter · Lu et al. 2026). Before publishing, set your name/ORCID and the repo URL
-in `CITATION.cff`.
+@0xCodez · @alex_prompter · Lu et al. 2026). The repo URL is set in `CITATION.cff`; replace the
+author name there with your real name/ORCID if you prefer.
 
 ## Quick start
 1. Read `INSTRUCTIONS-KERNEL.md` (the always-on surface) and `DEPLOY-IN-COWORK.md`.

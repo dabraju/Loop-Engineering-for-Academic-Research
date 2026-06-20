@@ -1,5 +1,7 @@
 # Academic Research Skills — Cowork edition (geography & political-economy build)
 
+**Repository:** https://github.com/dabraju/Loop-Engineering-for-Academic-Research
+
 A transform of **ARS v3.12.0** (a Claude Code plugin by Cheng-I Wu, CC-BY-NC-4.0) into
 **Claude Cowork skills**, extended for human geography, urban geography, political
 economy, political ecology, southern urbanism, and critical infrastructure studies.
